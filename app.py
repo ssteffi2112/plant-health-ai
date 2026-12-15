@@ -279,7 +279,7 @@ if "prediction" in st.session_state:
 
                 with st.spinner("Generating explanation..."):
                     response = client.models.generate_content(
-                        model="gemini-2.5-flash",
+                        model="gemini-3.5-flash-lite",
                         contents=prompt
                     )
                     st.session_state["explanation"] = response.text
